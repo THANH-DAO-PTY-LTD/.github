@@ -28,6 +28,6 @@ Small, local-first, open-source tools for running real work. Each project takes 
 
 **Work with BIXSO**
 
-Want one of these set up for your business, or shaped around how your team works? BIXSO provides business workflow advisory and implementation: [bixso.ai](https://bixso.ai).
+Want one of these set up for your business, or shaped around how your team works? BIXSO provides business workflow advisory and implementation: [bixso.ai](https://bixso.ai/?utm_source=github&utm_medium=org-profile&utm_campaign=bixso-os).
 
 <sub>BIXSO is a product of Thanh Dao Pty Ltd, Australia. BIXSO and the BIXSO logo are trademarks of Thanh Dao Pty Ltd; the MIT license covers the code, not the names or logo.</sub>
